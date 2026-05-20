@@ -1,0 +1,322 @@
+2026-05-19 22:57:59 | INFO     | ==================================================
+2026-05-19 22:57:59 | INFO     | Trading Bot started
+2026-05-19 22:58:03 | INFO     | Order placing: BUY 0.001 BTCUSDT @ MARKET
+2026-05-19 22:58:04 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 22:58:04 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'recvWindow': 10000, 'timestamp': 1779211684232}
+2026-05-19 22:58:04 | DEBUG    | [RES] Status 200: {'orderId': 13163749694, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'pOWtt6KaB1STv2QCfqqLir', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779211684413}
+2026-05-19 22:58:04 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 22:58:04 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13163749694, 'recvWindow': 10000, 'timestamp': 1779211684573, 'signature': '7cd83b0214d288578a42a9e7d5b59ca18b61e7768cd7612ef28f656e0b63408b'}
+2026-05-19 22:58:04 | DEBUG    | [RES] Status 200: {'orderId': 13163749694, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'pOWtt6KaB1STv2QCfqqLir', 'price': '0.00', 'avgPrice': '76908.400000', 'origQty': '0.0010', 'executedQty': '0.0010', 'cumQuote': '76.908400', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1779211684413, 'updateTime': 1779211684413}
+2026-05-19 22:58:04 | INFO     | Updated MARKET status >> FILLED | Executed: 0.0010 | AvgPrice: 76908.400000
+2026-05-19 22:58:04 | INFO     | Order SUCCESS >> ID: 13163749694 | Status: FILLED | Executed: 0.0010
+2026-05-19 22:58:04 | INFO     | Trading Bot finished successfully
+2026-05-19 22:58:04 | INFO     | ==================================================
+2026-05-19 22:58:29 | INFO     | ==================================================
+2026-05-19 22:58:29 | INFO     | Trading Bot started
+2026-05-19 22:58:33 | INFO     | Order placing: SELL 0.001 BTCUSDT @ LIMIT price=76000.0
+2026-05-19 22:58:33 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 22:58:33 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 76000.0, 'timeInForce': 'GTC', 'recvWindow': 10000, 'timestamp': 1779211713725}
+2026-05-19 22:58:33 | DEBUG    | [RES] Status 200: {'orderId': 13163751519, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'Z83XbnbNaIXtFtJyfsBMtj', 'price': '76000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779211713883}
+2026-05-19 22:58:33 | INFO     | Order SUCCESS >> ID: 13163751519 | Status: NEW | Executed: 0.0000
+2026-05-19 22:58:33 | INFO     | Trading Bot finished successfully
+2026-05-19 22:58:33 | INFO     | ==================================================
+2026-05-19 23:00:06 | INFO     | ==================================================
+2026-05-19 23:00:06 | INFO     | Trading Bot started
+2026-05-19 23:00:08 | INFO     | Order placing: BUY 0.001 BTCUSDT @ MARKET
+2026-05-19 23:00:09 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 23:00:09 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'recvWindow': 10000, 'timestamp': 1779211809406}
+2026-05-19 23:00:09 | DEBUG    | [RES] Status 200: {'orderId': 13163757548, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'c2x4CbOtySMNbB3ZkNiZ2Y', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779211809569}
+2026-05-19 23:00:09 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 23:00:09 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13163757548, 'recvWindow': 10000, 'timestamp': 1779211809734, 'signature': '426fd6dcb8c3cf5323f18094fc804aff670a9af02118cad8513b857c9dc9dcc4'}
+2026-05-19 23:00:09 | DEBUG    | [RES] Status 200: {'orderId': 13163757548, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'c2x4CbOtySMNbB3ZkNiZ2Y', 'price': '0.00', 'avgPrice': '76869.820000', 'origQty': '0.0010', 'executedQty': '0.0010', 'cumQuote': '76.869820', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1779211809569, 'updateTime': 1779211809569}
+2026-05-19 23:00:09 | INFO     | Updated MARKET status >> FILLED | Executed: 0.0010 | AvgPrice: 76869.820000
+2026-05-19 23:00:09 | INFO     | Order SUCCESS >> ID: 13163757548 | Status: FILLED | Executed: 0.0010
+2026-05-19 23:00:09 | INFO     | Trading Bot finished successfully
+2026-05-19 23:00:09 | INFO     | ==================================================
+2026-05-19 23:00:19 | INFO     | ==================================================
+2026-05-19 23:00:19 | INFO     | Trading Bot started
+2026-05-19 23:00:22 | INFO     | Order placing: SELL 0.001 BTCUSDT @ MARKET
+2026-05-19 23:00:22 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 23:00:22 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 0.001, 'recvWindow': 10000, 'timestamp': 1779211823041}
+2026-05-19 23:00:23 | DEBUG    | [RES] Status 200: {'orderId': 13163758556, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '0IP2uT646NjWDuKfxbyxBV', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779211823237}
+2026-05-19 23:00:23 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 23:00:23 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13163758556, 'recvWindow': 10000, 'timestamp': 1779211823445, 'signature': '2efde7003c1299768e3c31f32bebf5d81ce8e4e11e34ac6bcb5a321d057d5ee0'}
+2026-05-19 23:00:23 | DEBUG    | [RES] Status 200: {'orderId': 13163758556, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': '0IP2uT646NjWDuKfxbyxBV', 'price': '0.00', 'avgPrice': '76851.800000', 'origQty': '0.0010', 'executedQty': '0.0010', 'cumQuote': '76.851800', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1779211823237, 'updateTime': 1779211823237}
+2026-05-19 23:00:23 | INFO     | Updated MARKET status >> FILLED | Executed: 0.0010 | AvgPrice: 76851.800000
+2026-05-19 23:00:23 | INFO     | Order SUCCESS >> ID: 13163758556 | Status: FILLED | Executed: 0.0010
+2026-05-19 23:00:23 | INFO     | Trading Bot finished successfully
+2026-05-19 23:00:23 | INFO     | ==================================================
+2026-05-19 23:00:35 | INFO     | ==================================================
+2026-05-19 23:00:35 | INFO     | Trading Bot started
+2026-05-19 23:00:38 | INFO     | Order placing: BUY 0.001 BTCUSDT @ LIMIT price=50000.0
+2026-05-19 23:00:39 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 23:00:39 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0, 'timeInForce': 'GTC', 'recvWindow': 10000, 'timestamp': 1779211839301}
+2026-05-19 23:00:39 | DEBUG    | [RES] Status 200: {'orderId': 13163759504, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'w3zXD9B3QqAlGYvOcs4Dex', 'price': '50000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779211839750}
+2026-05-19 23:00:39 | INFO     | Order SUCCESS >> ID: 13163759504 | Status: NEW | Executed: 0.0000
+2026-05-19 23:00:39 | INFO     | Trading Bot finished successfully
+2026-05-19 23:00:39 | INFO     | ==================================================
+2026-05-19 23:00:48 | INFO     | ==================================================
+2026-05-19 23:00:48 | INFO     | Trading Bot started
+2026-05-19 23:00:50 | INFO     | Order placing: SELL 0.001 BTCUSDT @ LIMIT price=76000.0
+2026-05-19 23:00:52 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 23:00:52 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 76000.0, 'timeInForce': 'GTC', 'recvWindow': 10000, 'timestamp': 1779211853071}
+2026-05-19 23:00:53 | DEBUG    | [RES] Status 200: {'orderId': 13163760661, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'T2JGSlH8WPw6hZZ0gUXExK', 'price': '76000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779211853229}
+2026-05-19 23:00:53 | INFO     | Order SUCCESS >> ID: 13163760661 | Status: NEW | Executed: 0.0000
+2026-05-19 23:00:53 | INFO     | Trading Bot finished successfully
+2026-05-19 23:00:53 | INFO     | ==================================================
+2026-05-19 23:07:29 | INFO     | ==================================================
+2026-05-19 23:07:29 | INFO     | Trading Bot started
+2026-05-19 23:07:29 | ERROR    | Validation failed: Price '76,845' valid number nahi hai. Example: 30000.5
+2026-05-19 23:07:33 | INFO     | ==================================================
+2026-05-19 23:07:33 | INFO     | Trading Bot started
+2026-05-19 23:07:37 | INFO     | Order placing: SELL 0.001 BTCUSDT @ LIMIT price=76845.0
+2026-05-19 23:07:38 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 23:07:38 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 76845.0, 'timeInForce': 'GTC', 'recvWindow': 10000, 'timestamp': 1779212258261}
+2026-05-19 23:07:38 | DEBUG    | [RES] Status 200: {'orderId': 13163786005, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'cHJyBEgn1wBFkitMXDInW2', 'price': '76845.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779212258449}
+2026-05-19 23:07:38 | INFO     | Order SUCCESS >> ID: 13163786005 | Status: NEW | Executed: 0.0000
+2026-05-19 23:07:38 | INFO     | Trading Bot finished successfully
+2026-05-19 23:07:38 | INFO     | ==================================================
+2026-05-19 23:10:09 | INFO     | ==================================================
+2026-05-19 23:18:30 | INFO     | ==================================================
+2026-05-19 23:18:30 | INFO     | Trading Bot started
+2026-05-19 23:18:31 | INFO     | Order placing: SELL 0.001 BTCUSDT @ LIMIT price=76845.0
+2026-05-19 23:18:32 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 23:18:32 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 76845.0, 'timeInForce': 'GTC', 'recvWindow': 10000, 'timestamp': 1779212912263}
+2026-05-19 23:18:32 | DEBUG    | [RES] Status 200: {'orderId': 13163825118, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'aCJ6GOXatNZXFibUu3SEwp', 'price': '76845.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779212912478}
+2026-05-19 23:18:32 | INFO     | Order SUCCESS >> ID: 13163825118 | Status: NEW | Executed: 0.0000
+2026-05-19 23:18:32 | INFO     | Trading Bot finished successfully
+2026-05-19 23:18:32 | INFO     | ==================================================
+2026-05-19 23:29:43 | INFO     | ==================================================
+2026-05-19 23:29:43 | INFO     | Trading Bot started
+2026-05-19 23:29:45 | INFO     | Order placing: SELL 0.01 BTCUSDT @ STOP_MARKET stop=76911.52
+2026-05-19 23:29:46 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 23:29:46 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 76911.52, 'recvWindow': 10000, 'timestamp': 1779213586343}
+2026-05-19 23:29:46 | DEBUG    | [RES] Status 400: {'code': -4120, 'msg': 'Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.'}
+2026-05-19 23:29:46 | ERROR    | Binance API Error: Binance Error [-4120]: Order type not supported for this endpoint. Please use the Algo Order API endpoints instead.
+2026-05-19 23:37:12 | INFO     | ==================================================
+2026-05-19 23:37:12 | INFO     | Trading Bot started
+2026-05-19 23:37:14 | INFO     | Order placing: SELL 0.001 BTCUSDT @ LIMIT price=76845.0
+2026-05-19 23:37:14 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 23:37:14 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 76845.0, 'timeInForce': 'GTC', 'recvWindow': 10000, 'timestamp': 1779214034444}
+2026-05-19 23:37:14 | DEBUG    | [RES] Status 200: {'orderId': 13163891579, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'F2F7adCIKRPYt1iML7ojnp', 'price': '76845.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779214034917}
+2026-05-19 23:37:14 | INFO     | Order SUCCESS >> ID: 13163891579 | Status: NEW | Executed: 0.0000
+2026-05-19 23:37:14 | INFO     | Trading Bot finished successfully
+2026-05-19 23:37:14 | INFO     | ==================================================
+2026-05-19 23:37:31 | INFO     | ==================================================
+2026-05-19 23:37:31 | INFO     | Trading Bot started
+2026-05-19 23:37:34 | INFO     | Order placing: SELL 0.001 BTCUSDT @ MARKET
+2026-05-19 23:37:35 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 23:37:35 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 0.001, 'recvWindow': 10000, 'timestamp': 1779214055483}
+2026-05-19 23:37:35 | DEBUG    | [RES] Status 200: {'orderId': 13163892831, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'GsFcJ58NdxgXCTfQJlyE7j', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779214055642}
+2026-05-19 23:37:35 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-19 23:37:35 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13163892831, 'recvWindow': 10000, 'timestamp': 1779214056102, 'signature': '5f46035a3c828b5315a8693a03b396928b6888c52087af8972517522b3228574'}
+2026-05-19 23:37:36 | DEBUG    | [RES] Status 200: {'orderId': 13163892831, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'GsFcJ58NdxgXCTfQJlyE7j', 'price': '0.00', 'avgPrice': '76867.600000', 'origQty': '0.0010', 'executedQty': '0.0010', 'cumQuote': '76.867600', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1779214055642, 'updateTime': 1779214055642}
+2026-05-19 23:37:36 | INFO     | Updated MARKET status >> FILLED | Executed: 0.0010 | AvgPrice: 76867.600000
+2026-05-19 23:37:36 | INFO     | Order SUCCESS >> ID: 13163892831 | Status: FILLED | Executed: 0.0010
+2026-05-19 23:37:36 | INFO     | Trading Bot finished successfully
+2026-05-19 23:37:36 | INFO     | ==================================================
+2026-05-19 23:43:47 | INFO     | ==================================================
+2026-05-19 23:43:47 | INFO     | Trading Bot started
+2026-05-19 23:43:49 | INFO     | Order placing: SELL 0.001 BTCUSDT @ MARKET
+2026-05-19 23:43:49 | ERROR    | Unexpected error: BinanceClient.place_order() got an unexpected keyword argument 'stop_price'
+Traceback (most recent call last):
+  File "C:\Users\shubh\Downloads\trading_bot_submission\trading_bot\bot\cli.py", line 151, in main
+    response = place_order(client, validated)
+  File "C:\Users\shubh\Downloads\trading_bot_submission\trading_bot\bot\orders.py", line 42, in place_order
+    response = client.place_order(
+TypeError: BinanceClient.place_order() got an unexpected keyword argument 'stop_price'
+2026-05-20 13:13:44 | INFO     | ==================================================
+2026-05-20 13:13:44 | INFO     | Trading Bot started
+2026-05-20 13:13:49 | INFO     | Order placing: SELL 0.001 BTCUSDT @ MARKET
+2026-05-20 13:13:49 | ERROR    | Unexpected error: BinanceClient.place_order() got an unexpected keyword argument 'stop_price'
+Traceback (most recent call last):
+  File "C:\Users\shubh\Downloads\trading_bot_submission\trading_bot\bot\cli.py", line 151, in main
+    response = place_order(client, validated)
+  File "C:\Users\shubh\Downloads\trading_bot_submission\trading_bot\bot\orders.py", line 42, in place_order
+    response = client.place_order(
+TypeError: BinanceClient.place_order() got an unexpected keyword argument 'stop_price'
+2026-05-20 13:17:22 | INFO     | ==================================================
+2026-05-20 13:17:22 | INFO     | Trading Bot started
+2026-05-20 13:17:24 | INFO     | Order placing: SELL 0.001 BTCUSDT @ MARKET
+2026-05-20 13:17:24 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:17:24 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 0.001, 'recvWindow': 10000, 'timestamp': 1779263245153}
+2026-05-20 13:17:24 | DEBUG    | [RES] Status 200: {'orderId': 13166824137, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'qQyfBnUERJcQJ7FEVvLJwJ', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779263245323}
+2026-05-20 13:17:25 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:17:25 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13166824137, 'recvWindow': 10000, 'timestamp': 1779263245805, 'signature': 'cad5ce01e54da4b0242a25e2e166d5c03d53c099a6c55b20db07b7021c62df5c'}
+2026-05-20 13:17:25 | DEBUG    | [RES] Status 400: {'code': -2013, 'msg': 'Order does not exist.'}
+2026-05-20 13:17:25 | WARNING  | Could not refresh MARKET order status: Binance Error [-2013]: Order does not exist.
+2026-05-20 13:17:25 | INFO     | Order SUCCESS >> ID: 13166824137 | Status: NEW | Executed: 0.0000
+2026-05-20 13:17:25 | INFO     | Trading Bot finished successfully
+2026-05-20 13:17:25 | INFO     | ==================================================
+2026-05-20 13:17:45 | INFO     | ==================================================
+2026-05-20 13:17:45 | INFO     | Trading Bot started
+2026-05-20 13:17:46 | INFO     | Order placing: BUY 0.001 BTCUSDT @ MARKET
+2026-05-20 13:17:46 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:17:46 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'recvWindow': 10000, 'timestamp': 1779263266937}
+2026-05-20 13:17:46 | DEBUG    | [RES] Status 200: {'orderId': 13166825112, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'IpbUldJOIrTasuPanLPJae', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779263267102}
+2026-05-20 13:17:47 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:17:47 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13166825112, 'recvWindow': 10000, 'timestamp': 1779263267559, 'signature': '3d776580be7e9527f9836a4dedd14448fcac687636a89496c18449eba232d944'}
+2026-05-20 13:17:47 | DEBUG    | [RES] Status 200: {'orderId': 13166825112, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'IpbUldJOIrTasuPanLPJae', 'price': '0.00', 'avgPrice': '77293.600000', 'origQty': '0.0010', 'executedQty': '0.0010', 'cumQuote': '77.293600', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1779263267102, 'updateTime': 1779263267102}
+2026-05-20 13:17:47 | INFO     | Updated MARKET status >> FILLED | Executed: 0.0010 | AvgPrice: 77293.600000
+2026-05-20 13:17:47 | INFO     | Order SUCCESS >> ID: 13166825112 | Status: FILLED | Executed: 0.0010
+2026-05-20 13:17:47 | INFO     | Trading Bot finished successfully
+2026-05-20 13:17:47 | INFO     | ==================================================
+2026-05-20 13:26:17 | INFO     | ==================================================
+2026-05-20 13:26:17 | INFO     | Trading Bot started
+2026-05-20 13:26:22 | INFO     | Order placing: BUY 0.01 BTCUSDT @ MARKET
+2026-05-20 13:26:23 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:26:23 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'recvWindow': 10000, 'timestamp': 1779263783562}
+2026-05-20 13:26:23 | DEBUG    | [RES] Status 200: {'orderId': 13166849050, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'yTIvcBumwq3eWh2szqOEQk', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779263783946}
+2026-05-20 13:26:23 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:26:23 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13166849050, 'recvWindow': 10000, 'timestamp': 1779263784402, 'signature': 'eb8e400cc5bc0c5a9843cbadf2e4932bc1bc0003be9397362fbd965fb882f837'}
+2026-05-20 13:26:24 | DEBUG    | [RES] Status 200: {'orderId': 13166849050, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'yTIvcBumwq3eWh2szqOEQk', 'price': '0.00', 'avgPrice': '77264.100000', 'origQty': '0.0100', 'executedQty': '0.0100', 'cumQuote': '772.641000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1779263783946, 'updateTime': 1779263783946}
+2026-05-20 13:26:24 | INFO     | Updated MARKET status >> FILLED | Executed: 0.0100 | AvgPrice: 77264.100000
+2026-05-20 13:26:24 | INFO     | Order SUCCESS >> ID: 13166849050 | Status: FILLED | Executed: 0.0100
+2026-05-20 13:26:24 | INFO     | Trading Bot finished successfully
+2026-05-20 13:26:24 | INFO     | ==================================================
+2026-05-20 13:26:34 | INFO     | ==================================================
+2026-05-20 13:26:34 | INFO     | Trading Bot started
+2026-05-20 13:26:35 | INFO     | Order placing: SELL 0.01 BTCUSDT @ MARKET
+2026-05-20 13:26:35 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:26:35 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 0.01, 'recvWindow': 10000, 'timestamp': 1779263796391}
+2026-05-20 13:26:36 | DEBUG    | [RES] Status 200: {'orderId': 13166849545, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'r7mJ93xyFLWnTXUXZ5ITJS', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779263796863}
+2026-05-20 13:26:36 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:26:36 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13166849545, 'recvWindow': 10000, 'timestamp': 1779263797029, 'signature': 'ec0e160989be3c49f8232181b7a5bec57a098ff93a66746535c577eb0fa744ac'}
+2026-05-20 13:26:36 | DEBUG    | [RES] Status 200: {'orderId': 13166849545, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'r7mJ93xyFLWnTXUXZ5ITJS', 'price': '0.00', 'avgPrice': '77263.900000', 'origQty': '0.0100', 'executedQty': '0.0100', 'cumQuote': '772.639000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1779263796863, 'updateTime': 1779263796863}
+2026-05-20 13:26:36 | INFO     | Updated MARKET status >> FILLED | Executed: 0.0100 | AvgPrice: 77263.900000
+2026-05-20 13:26:36 | INFO     | Order SUCCESS >> ID: 13166849545 | Status: FILLED | Executed: 0.0100
+2026-05-20 13:26:36 | INFO     | Trading Bot finished successfully
+2026-05-20 13:26:36 | INFO     | ==================================================
+2026-05-20 13:26:48 | INFO     | ==================================================
+2026-05-20 13:26:48 | INFO     | Trading Bot started
+2026-05-20 13:26:49 | INFO     | Order placing: SELL 0.01 BTCUSDT @ LIMIT price=999999.0
+2026-05-20 13:26:49 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:26:49 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 999999.0, 'timeInForce': 'GTC', 'recvWindow': 10000, 'timestamp': 1779263810389}
+2026-05-20 13:26:50 | DEBUG    | [RES] Status 400: {'code': -4002, 'msg': 'Price greater than max price.'}
+2026-05-20 13:26:50 | ERROR    | Binance API Error: Binance Error [-4002]: Price greater than max price.
+2026-05-20 13:26:58 | INFO     | ==================================================
+2026-05-20 13:26:58 | INFO     | Trading Bot started
+2026-05-20 13:26:58 | ERROR    | Validation failed: Side 'ABC' invalid hai. Sirf ['BUY', 'SELL'] allowed hain.
+2026-05-20 13:27:34 | INFO     | ==================================================
+2026-05-20 13:27:34 | INFO     | Trading Bot started
+2026-05-20 13:27:34 | ERROR    | Validation failed: LIMIT order ke liye --price dena zaroori hai.
+2026-05-20 13:27:47 | INFO     | ==================================================
+2026-05-20 13:27:47 | INFO     | Trading Bot started
+2026-05-20 13:27:47 | ERROR    | Validation failed: LIMIT order ke liye --price dena zaroori hai.
+2026-05-20 13:29:26 | INFO     | ==================================================
+2026-05-20 13:29:26 | INFO     | Trading Bot started
+2026-05-20 13:29:26 | ERROR    | Validation failed: LIMIT order ke liye --price dena zaroori hai.
+2026-05-20 13:31:17 | INFO     | ==================================================
+2026-05-20 13:31:17 | INFO     | Trading Bot started
+2026-05-20 13:31:23 | INFO     | Order placing: BUY 0.01 BTCUSDT @ MARKET
+2026-05-20 13:31:23 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:31:23 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'recvWindow': 10000, 'timestamp': 1779264083779}
+2026-05-20 13:31:23 | DEBUG    | [RES] Status 200: {'orderId': 13166864209, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '3k1shJETj5lmxLEYo6l1p2', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779264084258}
+2026-05-20 13:31:24 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:31:24 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13166864209, 'recvWindow': 10000, 'timestamp': 1779264084427, 'signature': 'e22e8e24627afb3fc3568ba6a99491053e78ac8c9c01c232b224472e1e389a85'}
+2026-05-20 13:31:24 | DEBUG    | [RES] Status 400: {'code': -2013, 'msg': 'Order does not exist.'}
+2026-05-20 13:31:24 | WARNING  | Could not refresh MARKET order status: Binance Error [-2013]: Order does not exist.
+2026-05-20 13:31:24 | INFO     | Order SUCCESS >> ID: 13166864209 | Status: NEW | Executed: 0.0000
+2026-05-20 13:31:24 | INFO     | Trading Bot finished successfully
+2026-05-20 13:31:24 | INFO     | ==================================================
+2026-05-20 13:31:49 | INFO     | ==================================================
+2026-05-20 13:31:49 | INFO     | Trading Bot started
+2026-05-20 13:31:52 | INFO     | Order placing: SELL 0.01 BTCUSDT @ LIMIT price=76000.0
+2026-05-20 13:31:52 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:31:52 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 76000.0, 'timeInForce': 'GTC', 'recvWindow': 10000, 'timestamp': 1779264112688}
+2026-05-20 13:31:52 | DEBUG    | [RES] Status 200: {'orderId': 13166865844, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'pN0bxZo57NW9CTnhJmzT3k', 'price': '76000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779264112846}
+2026-05-20 13:31:52 | INFO     | Order SUCCESS >> ID: 13166865844 | Status: NEW | Executed: 0.0000
+2026-05-20 13:31:52 | INFO     | Trading Bot finished successfully
+2026-05-20 13:31:52 | INFO     | ==================================================
+2026-05-20 13:37:42 | INFO     | ==================================================
+2026-05-20 13:37:42 | INFO     | Trading Bot started
+2026-05-20 13:37:45 | INFO     | Order placing: BUY 0.01 BTCUSDT @ MARKET
+2026-05-20 13:37:45 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:37:45 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'recvWindow': 10000, 'timestamp': 1779264465852}
+2026-05-20 13:37:45 | DEBUG    | [RES] Status 200: {'orderId': 13166885154, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'QSA34a8YsHsJqyencrz7wb', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779264466013}
+2026-05-20 13:37:47 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:37:47 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13166885154, 'recvWindow': 10000, 'timestamp': 1779264467459, 'signature': 'd9dea690c78331a8a47fc9c6c8478bab28dc280807b89018bdeb51ef688bc50b'}
+2026-05-20 13:37:47 | DEBUG    | [RES] Status 200: {'orderId': 13166885154, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'QSA34a8YsHsJqyencrz7wb', 'price': '0.00', 'avgPrice': '77249.900000', 'origQty': '0.0100', 'executedQty': '0.0100', 'cumQuote': '772.499000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1779264466013, 'updateTime': 1779264466013}
+2026-05-20 13:37:47 | INFO     | Updated MARKET status >> FILLED | Executed: 0.0100 | AvgPrice: 77249.900000
+2026-05-20 13:37:47 | INFO     | Order SUCCESS >> ID: 13166885154 | Status: FILLED | Executed: 0.0100
+2026-05-20 13:37:47 | INFO     | Trading Bot finished successfully
+2026-05-20 13:37:47 | INFO     | ==================================================
+2026-05-20 13:41:53 | INFO     | ==================================================
+2026-05-20 13:41:53 | INFO     | Trading Bot started
+2026-05-20 13:41:57 | INFO     | Order placing: SELL 0.01 BTCUSDT @ LIMIT price=77200.0
+2026-05-20 13:41:59 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:41:59 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 77200.0, 'timeInForce': 'GTC', 'recvWindow': 10000, 'timestamp': 1779264719421}
+2026-05-20 13:41:59 | DEBUG    | [RES] Status 200: {'orderId': 13166899476, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '2z94BrdSIuejP02vTNcHcV', 'price': '77200.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779264719592}
+2026-05-20 13:41:59 | INFO     | Order SUCCESS >> ID: 13166899476 | Status: NEW | Executed: 0.0000
+2026-05-20 13:41:59 | INFO     | Trading Bot finished successfully
+2026-05-20 13:41:59 | INFO     | ==================================================
+2026-05-20 13:44:09 | INFO     | ==================================================
+2026-05-20 13:44:09 | INFO     | Trading Bot started
+2026-05-20 13:44:12 | INFO     | Order placing: SELL 0.01 BTCUSDT @ LIMIT price=77200.0
+2026-05-20 13:44:13 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:44:13 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 77200.0, 'timeInForce': 'GTC', 'recvWindow': 10000, 'timestamp': 1779264853678}
+2026-05-20 13:44:13 | DEBUG    | [RES] Status 200: {'orderId': 13166907019, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'NMS8eHFdf3KalJeAQrd18g', 'price': '77200.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779264854150}
+2026-05-20 13:44:13 | INFO     | Order SUCCESS >> ID: 13166907019 | Status: NEW | Executed: 0.0000
+2026-05-20 13:44:13 | INFO     | Trading Bot finished successfully
+2026-05-20 13:44:13 | INFO     | ==================================================
+2026-05-20 13:49:05 | INFO     | ==================================================
+2026-05-20 13:49:05 | INFO     | Trading Bot started
+2026-05-20 13:49:07 | INFO     | Order placing: BUY 0.01 BTCUSDT @ MARKET
+2026-05-20 13:49:07 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:49:07 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'recvWindow': 10000, 'timestamp': 1779265148134}
+2026-05-20 13:49:08 | DEBUG    | [RES] Status 200: {'orderId': 13166923204, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'gGkcJD4QmwYBvvBxNbhLOv', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779265148298}
+2026-05-20 13:49:09 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:49:09 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13166923204, 'recvWindow': 10000, 'timestamp': 1779265149769, 'signature': 'b4ec1cf0a1d7558824a33a5d76d2d848f530b4680fc4c86ae06e0e29a0422b1f'}
+2026-05-20 13:49:09 | DEBUG    | [RES] Status 200: {'orderId': 13166923204, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'gGkcJD4QmwYBvvBxNbhLOv', 'price': '0.00', 'avgPrice': '77250.000000', 'origQty': '0.0100', 'executedQty': '0.0100', 'cumQuote': '772.500000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1779265148298, 'updateTime': 1779265148298}
+2026-05-20 13:49:09 | INFO     | Updated MARKET status >> FILLED | Executed: 0.0100 | AvgPrice: 77250.000000
+2026-05-20 13:49:09 | INFO     | Order SUCCESS >> ID: 13166923204 | Status: FILLED | Executed: 0.0100
+2026-05-20 13:49:09 | INFO     | Trading Bot finished successfully
+2026-05-20 13:49:09 | INFO     | ==================================================
+2026-05-20 13:49:18 | INFO     | ==================================================
+2026-05-20 13:49:18 | INFO     | Trading Bot started
+2026-05-20 13:49:21 | INFO     | Order placing: SELL 0.01 BTCUSDT @ LIMIT price=77200.0
+2026-05-20 13:49:21 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:49:21 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 77200.0, 'timeInForce': 'GTC', 'recvWindow': 10000, 'timestamp': 1779265161776}
+2026-05-20 13:49:21 | DEBUG    | [RES] Status 200: {'orderId': 13166923985, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'phthqDOnN8GefVFWyL0KTb', 'price': '77200.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779265161941}
+2026-05-20 13:49:21 | INFO     | Order SUCCESS >> ID: 13166923985 | Status: NEW | Executed: 0.0000
+2026-05-20 13:49:21 | INFO     | Trading Bot finished successfully
+2026-05-20 13:49:21 | INFO     | ==================================================
+2026-05-20 13:49:40 | INFO     | ==================================================
+2026-05-20 13:49:40 | INFO     | Trading Bot started
+2026-05-20 13:49:42 | INFO     | Order placing: SELL 0.01 BTCUSDT @ MARKET
+2026-05-20 13:49:43 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:49:43 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 0.01, 'recvWindow': 10000, 'timestamp': 1779265183498}
+2026-05-20 13:49:43 | DEBUG    | [RES] Status 200: {'orderId': 13166925211, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'DTk8BWeoVz3IW8e0mI8CYs', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779265183682}
+2026-05-20 13:49:44 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:49:44 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13166925211, 'recvWindow': 10000, 'timestamp': 1779265185152, 'signature': '2bdb29cbbfba5259d7050f5f3410cbd5a076749f46a71347f79bd8fbb2c86576'}
+2026-05-20 13:49:45 | DEBUG    | [RES] Status 200: {'orderId': 13166925211, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'DTk8BWeoVz3IW8e0mI8CYs', 'price': '0.00', 'avgPrice': '77243.312000', 'origQty': '0.0100', 'executedQty': '0.0100', 'cumQuote': '772.433120', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1779265183682, 'updateTime': 1779265183682}
+2026-05-20 13:49:45 | INFO     | Updated MARKET status >> FILLED | Executed: 0.0100 | AvgPrice: 77243.312000
+2026-05-20 13:49:45 | INFO     | Order SUCCESS >> ID: 13166925211 | Status: FILLED | Executed: 0.0100
+2026-05-20 13:49:45 | INFO     | Trading Bot finished successfully
+2026-05-20 13:49:45 | INFO     | ==================================================
+2026-05-20 13:52:04 | INFO     | ==================================================
+2026-05-20 13:52:04 | INFO     | Trading Bot started
+2026-05-20 13:52:07 | INFO     | Order placing: BUY 0.01 BTCUSDT @ MARKET
+2026-05-20 13:52:07 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:52:07 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'recvWindow': 10000, 'timestamp': 1779265327786}
+2026-05-20 13:52:07 | DEBUG    | [RES] Status 200: {'orderId': 13166933252, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '6noiLX4vMRbzJS32yefZ9g', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779265328256}
+2026-05-20 13:52:09 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 13:52:09 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13166933252, 'recvWindow': 10000, 'timestamp': 1779265329429, 'signature': 'e0f25f6b8afb9e0fe53e0b913b86ad2922d3f47578bc108c9f82cf33525682e6'}
+2026-05-20 13:52:09 | DEBUG    | [RES] Status 200: {'orderId': 13166933252, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': '6noiLX4vMRbzJS32yefZ9g', 'price': '0.00', 'avgPrice': '77250.000000', 'origQty': '0.0100', 'executedQty': '0.0100', 'cumQuote': '772.500000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1779265328256, 'updateTime': 1779265328256}
+2026-05-20 13:52:09 | INFO     | Updated MARKET status >> FILLED | Executed: 0.0100 | AvgPrice: 77250.000000
+2026-05-20 13:52:09 | INFO     | Order SUCCESS >> ID: 13166933252 | Status: FILLED | Executed: 0.0100
+2026-05-20 13:52:09 | INFO     | Trading Bot finished successfully
+2026-05-20 13:52:09 | INFO     | ==================================================
+2026-05-20 14:12:24 | INFO     | ==================================================
+2026-05-20 14:12:24 | INFO     | Trading Bot started
+2026-05-20 14:12:25 | INFO     | Order placing: BUY 0.001 BTCUSDT @ MARKET
+2026-05-20 14:12:26 | DEBUG    | [REQ] POST https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 14:12:26 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'recvWindow': 10000, 'timestamp': 1779266546371}
+2026-05-20 14:12:26 | DEBUG    | [RES] Status 200: {'orderId': 13167010019, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'f9ZiyZGhFaK5kPdD3Lc1bo', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779266546831}
+2026-05-20 14:12:27 | DEBUG    | [REQ] GET https://testnet.binancefuture.com/fapi/v1/order
+2026-05-20 14:12:27 | DEBUG    | [REQ] Params: {'symbol': 'BTCUSDT', 'orderId': 13167010019, 'recvWindow': 10000, 'timestamp': 1779266548005, 'signature': '1f4c6dd1071406987c2fb8bb074c6587e10b19573d40de229da5e1dc29e7f0e0'}
+2026-05-20 14:12:28 | DEBUG    | [RES] Status 200: {'orderId': 13167010019, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'f9ZiyZGhFaK5kPdD3Lc1bo', 'price': '0.00', 'avgPrice': '77499.900000', 'origQty': '0.0010', 'executedQty': '0.0010', 'cumQuote': '77.499900', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'time': 1779266546831, 'updateTime': 1779266546831}
+2026-05-20 14:12:28 | INFO     | Updated MARKET status >> FILLED | Executed: 0.0010 | AvgPrice: 77499.900000
+2026-05-20 14:12:28 | INFO     | Order SUCCESS >> ID: 13167010019 | Status: FILLED | Executed: 0.0010
+2026-05-20 14:12:28 | INFO     | Trading Bot finished successfully
+2026-05-20 14:12:28 | INFO     | ==================================================
